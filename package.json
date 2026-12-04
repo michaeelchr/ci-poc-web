@@ -1,0 +1,13 @@
+{
+  "name": "ci-poc-web",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "build": "node src/build.js"
+  },
+  "dependencies": {
+    "marked": "^15.0.0",
+    "dayjs": "^1.11.13"
+  }
+}
